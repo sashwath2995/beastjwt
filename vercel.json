@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [{
+    "src": "decode.py",
+    "use": "@vercel/python"
+  }],
+  "routes": [{
+    "src": "/(.*)",
+    "dest": "decode.py"
+  }]
+}
